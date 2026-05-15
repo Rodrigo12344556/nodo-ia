@@ -1,0 +1,23 @@
+---
+pid: 12060
+cwd: |
+  C:\Users\RODRIGO
+---
+PS C:\Users\RODRIGO>
+PS C:\Users\RODRIGO> npm create vite@latest nodo-ia -- --template react        
+>> cd nodo-ia
+>> npm install -D tailwindcss postcss autoprefixer
+>> npx tailwindcss init -pnpm create vite@latest nodo-ia -- --template react   
+>> cd nodo-ia
+>> npm install -D tailwindcss postcss autoprefixer
+>> npx tailwindcss init -pnpm create vite@latest nodo-ia -- --template react   
+>> cd nodo-ia
+>> npm install -D tailwindcss postcss autoprefixer
+>> npx tailwindcss init -pnpm create vite@latest nodo-ia -- --template react   
+>> npx tailwindcss init -pcd C:\Users\RODRIGO\.cursor\projects\empty-window
+>> npm install -D tailwindcss postcss autoprefixer
+>> npm run devcd C:\Users\RODRIGO\.cursor\projects\empty-window
+>> npm install
+>> npm run devcd C:\Users\RODRIGO\.cursor\projects\empty-window
+>> git initcd C:\Users\RODRIGO\.cursor\projects\empty-window
+>> git initgit add .

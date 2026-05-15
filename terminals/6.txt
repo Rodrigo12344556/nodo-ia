@@ -1,0 +1,24 @@
+---
+pid: 19144
+cwd: |
+  C:\Users\RODRIGO\.cursor\projects\empty-window
+last_command: npm run dev
+last_exit_code: 1
+---
+PS C:\Users\RODRIGO> cd C:\Users\RODRIGO\.cursor\projects\empty-window
+PS C:\Users\RODRIGO\.cursor\projects\empty-window> git init
+Initialized empty Git repository in C:/Users/RODRIGO/.cursor/projects/empty-window/.git/
+PS C:\Users\RODRIGO\.cursor\projects\empty-window> 
+PS C:\Users\RODRIGO\.cursor\projects\empty-window> npm run dev
+
+> nexflow-ai-landing@1.0.0 dev
+> vite
+
+Port 5173 is in use, trying another one...
+
+  VITE v6.4.2  ready in 490 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+PS C:\Users\RODRIGO\.cursor\projects\empty-window> git add .
